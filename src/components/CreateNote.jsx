@@ -1,3 +1,4 @@
+// Icons
 import { FaSave } from "react-icons/fa";
 
 export const CreateNote = ({ inputText, setInputText, saveHandler }) => {

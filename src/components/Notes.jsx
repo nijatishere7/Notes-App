@@ -1,11 +1,16 @@
-import { CreateNote } from "./CreateNote";
+// Hooks
 import { useEffect, useState } from "react";
-import { v4 as uuid } from "uuid";
+
+// Components
 import { Note } from "./Note";
+import { CreateNote } from "./CreateNote";
+
+// Uuid
+import { v4 as uuid } from "uuid";
 
 export const Notes = () => {
-  const [inputText, setInputText] = useState("");
   const [notes, setNotes] = useState([]);
+  const [inputText, setInputText] = useState("");
   const [editToggle, setEditToggle] = useState(null);
   const [showCreate, setShowCreate] = useState(false);
 
@@ -18,8 +23,8 @@ export const Notes = () => {
     if (editToggle) {
       setNotes(
         notes.map((note) =>
-          note.id === editToggle ? { ...note, text: inputText } : note
-        )
+          note.id === editToggle ? { ...note, text: inputText } : note,
+        ),
       );
     } else {
       setNotes((prevNotes) => [
@@ -90,7 +95,7 @@ export const Notes = () => {
               editHandler={editHandler}
               deleteHandler={deleteHandler}
             />
-          )
+          ),
         )}
       </div>
     </>

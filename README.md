@@ -1,16 +1,35 @@
-# React + Vite
+📝 Notes App — Keep Your Thoughts Organized
+Bu layihə, istifadəçilərin gündəlik qeydlərini sürətli şəkildə yaratması, redaktə etməsi və silməsi üçün hazırlanmış müasir bir React tətbiqidir. Minimalist dizaynı və LocalStorage inteqrasiyası ilə qeydləriniz brauzeri bağlasanız belə təhlükəsiz qalır.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Özəlliklər
+Qeyd Yarat: Yeni qeydlər əlavə edin (maksimum 200 simvol).
 
-Currently, two official plugins are available:
+Redaktə Et: Mövcud qeydləri dərhal yeniləyin.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Sil: Lazımsız qeydləri bir kliklə təmizləyin.
 
-## React Compiler
+Davamlılıq (Persistence): localStorage sayəsində məlumatlar yaddaşda saxlanılır.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Responsiv Dizayn: Mobil, planşet və masaüstü ekranlar üçün tam uyğunlaşdırılmış (Grid layout).
 
-## Expanding the ESLint configuration
+Real-vaxt Simvol Sayğacı: Yazarkən limitinizi izləyin.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠 Texnoloji Stack
+React.js: Komponent əsaslı struktur və Hook-lar (useState, useEffect).
+
+Tailwind CSS: Sürətli və modern stilizasiya.
+
+React Icons: Vizual olaraq zəngin interfeys (FaSave, FaTrash, MdEdit, LuNotebookPen).
+
+UUID: Hər bir qeyd üçün unikal identifikatorların yaradılması.
+
+📂 Komponent Quruluşu
+Layihə modul sisteminə əsaslanır:
+
+Header: Tətbiqin başlığı və ikonası.
+
+Notes: Əsas məntiq mərkəzi (State management & LocalStorage).
+
+Note: Hər bir fərdi qeydin vizual görünüşü və idarəetmə düymələri.
+
+CreateNote: Yeni qeyd daxil etmək və ya mövcud olanı redaktə etmək üçün istifadə olunan forma.
