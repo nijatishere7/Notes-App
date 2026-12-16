@@ -1,35 +1,58 @@
-📝 Notes App — Keep Your Thoughts Organized
-Bu layihə, istifadəçilərin gündəlik qeydlərini sürətli şəkildə yaratması, redaktə etməsi və silməsi üçün hazırlanmış müasir bir React tətbiqidir. Minimalist dizaynı və LocalStorage inteqrasiyası ilə qeydləriniz brauzeri bağlasanız belə təhlükəsiz qalır.
+# React Notes App
 
-🚀 Özəlliklər
-Qeyd Yarat: Yeni qeydlər əlavə edin (maksimum 200 simvol).
+Notes app to create, edit and delete short notes, saved in the browser.
 
-Redaktə Et: Mövcud qeydləri dərhal yeniləyin.
+## Project Overview
 
-Sil: Lazımsız qeydləri bir kliklə təmizləyin.
+**React Notes App** is a single-screen notebook. Users open a note editor, write up to 200 characters, save, then edit or delete any note later; notes survive page reloads.
 
-Davamlılıq (Persistence): localStorage sayəsində məlumatlar yaddaşda saxlanılır.
+This project was designed and developed end-to-end, including the component structure, the create/edit state logic and the `localStorage` persistence.
 
-Responsiv Dizayn: Mobil, planşet və masaüstü ekranlar üçün tam uyğunlaşdırılmış (Grid layout).
+## Tech Stack
 
-Real-vaxt Simvol Sayğacı: Yazarkən limitinizi izləyin.
+### Frontend
+- React 19
+- Vite
+- Tailwind CSS v4
+- UUID
+- React Icons
 
-🛠 Texnoloji Stack
-React.js: Komponent əsaslı struktur və Hook-lar (useState, useEffect).
+### Hosting
+- Vercel
 
-Tailwind CSS: Sürətli və modern stilizasiya.
+## How It Works
 
-React Icons: Vizual olaraq zəngin interfeys (FaSave, FaTrash, MdEdit, LuNotebookPen).
+1. "Add New Note" opens the editor; saving adds a note with a UUID.
+2. Editing swaps a note for the editor in place and saves the new text to the same id.
+3. Notes are written to `localStorage` on every change and loaded on start.
 
-UUID: Hər bir qeyd üçün unikal identifikatorların yaradılması.
+## Platform Features
 
-📂 Komponent Quruluşu
-Layihə modul sisteminə əsaslanır:
+### Notes
+- Create notes (max 200 characters)
+- Edit in place
+- Delete
+- Saved in `localStorage`
 
-Header: Tətbiqin başlığı və ikonası.
+### Interface
+- Toggle button to open / close the editor
+- Note cards with edit and delete actions
+- Poppins font bundled locally
 
-Notes: Əsas məntiq mərkəzi (State management & LocalStorage).
+## Main Pages
 
-Note: Hər bir fərdi qeydin vizual görünüşü və idarəetmə düymələri.
+### App
+- `/` — Notes board
 
-CreateNote: Yeni qeyd daxil etmək və ya mövcud olanı redaktə etmək üçün istifadə olunan forma.
+## Quick Start
+
+Requires **Node.js 20+**.
+
+```powershell
+npm install
+npm run dev              # http://localhost:5173
+```
+
+## Author
+
+**Nijat Allahverdiyev** — Full Stack Developer
